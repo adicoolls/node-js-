@@ -1,0 +1,9 @@
+function now() { [native code] } : GET : /1767724183327 : GET : / 
+1767724231062 : GET : / 
+1767724417317 : GET : / 
+1767724578674 : GET : /.well-known/appspecific/com.chrome.devtools.json 
+1767725052736 : POST : /users 
+1767725059835 : GET : /users 
+1767725230514 : GET : /users 
+1767725251902 : GET : / 
+1767726761023 : GET : /
