@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>websocket demo</title>
+    <h2>WebSocket demo</h2>
+</head>
+<body>
+    <script>
+        let socket = new WebSocket("ws://localhost:8080");
+
+        socket.onopen = function() {
+            console.log("connected to server");
+            socket.send("hello from server");
+        };
+        socket.onmessage = function (event){
+            console.log("server reply : ", event.data);
+
+        };
+    </script>
+</body>
+</html>
